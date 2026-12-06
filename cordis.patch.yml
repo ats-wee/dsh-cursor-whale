@@ -1,0 +1,7 @@
+# dsh-cursor-whale —— 跟随鼠标的鲸鱼（Windows 托盘助手）
+#
+# 只挂一个 Host 行：启动随包携带的 DSH-Hotkey.exe，按本插件生命周期运行/退出。
+
+- insert:
+    - id: cursor-whale
+      name: dsh-cursor-whale

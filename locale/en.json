@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cursor whale",
+    "description": "Collapses the dsh-mini popout into a small transparent whale that follows the cursor, and brings it back with the mouse forward button. Windows only; requires the dsh-mini plugin and a desktop DSH install.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "跟随鲸鱼",
+    "description": "把 dsh-mini 的小窗收成一只跟着鼠标走的透明鲸鱼，按鼠标前进键切回小窗、再按一次收回。仅 Windows；需要先装 dsh-mini 插件，并使用 DSH 桌面端。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
